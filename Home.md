@@ -1,12 +1,23 @@
 Welcome to the JWorldWindEarth wiki!
 
-## Tutorial
-### Trek layer
+# Tutorial
+## Trek layer
 This layer can show and edit .gpx traces
 
 [WWE - Trek layer.webm](https://user-images.githubusercontent.com/18146968/214389839-9a849804-758f-49d1-a270-45e71d11c685.webm)
 
-### WMS layer
+## WMS layer
 Some predefined and custom WMS server can be handled by this layer
 
 [WWE - Layer WMS.webm](https://user-images.githubusercontent.com/18146968/214543048-85a96705-1cfb-454b-b53f-818ade02d878.webm)
+
+# FAQ
+Q: How to find the location of the local cached date ?
+> Menu Help,Aout, the paths will be displayed
+
+Q: Where are the logs ?
+> The logs are directly written to the output console, start the main jar with the console to read the logs  
+`$user>java -jar WWEarth.jar`
+
+Q: Why does the building have no textures
+> The buildings are "constructed" from the OpenStreetMap metadata which does not contains any textures
