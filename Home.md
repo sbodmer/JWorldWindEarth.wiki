@@ -22,6 +22,10 @@ Q: Where are the logs ?
 Q: Why does the building have no textures ?
 > The buildings are "constructed" from the OpenStreetMap metadata which does not contains any textures
 
+Q: Why does the building not load anymore ?
+> The buildings are fetched from the main OpenStreetMap API server which have a download limitation per IP per day.  
+Try again later. The fetche buildings are cached locally, so they will not be downloaded again next time.
+
 Q: Why is the application written in Java ?
 > Because the purpose of this application is to demonstrate the Java WorldWind SDK that Nasa provided.
 
