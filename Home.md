@@ -24,3 +24,7 @@ Q: Why does the building have no textures ?
 
 Q: Why is the application written in Java ?
 > Because the purpose of this application is to demonstrate the Java WorldWind SDK that Nasa provided.
+
+Q: Why is the there no Google maps layer ?
+> Google will not allow to use the maps data outside of there web javascript API, so no luck for us  
+the Java developpers because javascript has nothing to do with Java.
